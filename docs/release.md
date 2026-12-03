@@ -28,7 +28,7 @@ Une version se publie en poussant un tag. Tout le reste est automatique
 6. Vérifier la release sur la page *Releases*, puis essayer `install.sh` sur une machine propre : la commande doit afficher
    `Updated: qlang A -> qlang X.Y.Z`.
 7. **Le site du cours** (`quenti77/qlang-learn`) ne suit plus les releases tout seul : pour changer la version qu'il
-   embarque, modifier à la main `versions.json`, `QLANG_VERSION` et `STD_VERSION` dans ce dépôt. La documentation, elle,
+   embarque, modifier à la main `versions.json` et les deux fichiers de version à sa racine. La documentation, elle,
    est sur le site de documentation (https://doc.easyweb-quality.fr).
 
 Le workflow `.github/workflows/next.yml` publie en plus, à chaque changement de `main`, une pré-version nommée `next`

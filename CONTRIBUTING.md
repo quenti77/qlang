@@ -13,7 +13,7 @@ sécurité, ne passe **pas** par une issue publique : voir [SECURITY.md](SECURIT
 | [`qlang-test`](https://github.com/quenti77/qlang-test) | le paquet de tests (`describe` / `it` / `expect`) |
 | [`qlang-kit`](https://github.com/quenti77/qlang-kit) | la CLI / TUI : générateurs (`kit make`), lanceur de tests, navigateur de base, tableau de bord |
 | [`qlang-conformance`](https://github.com/quenti77/qlang-conformance) | ce que le langage promet, en programmes et résultats attendus |
-| [`qlang-learn`](https://github.com/quenti77/qlang-learn) | le site (cours, exercices, documentation, référence générée) |
+| [`qlang-learn`](https://github.com/quenti77/qlang-learn) | le site (cours et exercices) |
 
 ## Construire et tester
 
@@ -37,8 +37,8 @@ compiler : `QLANG=target/debug/qlang target/debug/qlang run --allow-process run.
   version, et `conformance.ref` le nomme : la CI d'un push sur `main` refuse une branche.
 - **La documentation** : `docs/language.md` (en français) pour le langage, `README.md` pour les commandes,
   `CHANGELOG.md` (une rubrique **Cassant** si quelque chose casse : voir [docs/stability.md](docs/stability.md) et
-  [docs/migration.md](docs/migration.md)). Le site reprend ces documents : sa traduction anglaise
-  (`content/en/reference/` dans `qlang-learn`) se met à jour à la main.
+  [docs/migration.md](docs/migration.md)). Le site de documentation (https://doc.easyweb-quality.fr)
+  reprend ces documents ; il se met à jour à la main.
 - **La version** : chaque pull request qui change le comportement monte la version de `Cargo.toml`, de
   `editors/vscode/package.json` et de son `package-lock.json` (le workflow « Release » vérifie qu'elles sont d'accord).
 - **Une CI verte** : tests sous Linux, macOS et Windows, `cargo fmt`, `clippy`, `cargo audit`, Rust 1.95, build

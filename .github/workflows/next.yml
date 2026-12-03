@@ -1,6 +1,6 @@
 name: Next
 
-# qlang as it is on main, for the documentation site (the version "next" of quenti77/qlang-learn): the browser build
+# qlang as it is on main, for the course site (the version "next" of quenti77/qlang-learn): the browser build
 # (qlang.wasm, qlang.mjs) and the reference of the prelude (reference.json), in a pre-release named `next` that is
 # replaced at every change. A pre-release is never "the latest release": install.sh and `qlang self-update` ignore it.
 on:
@@ -44,14 +44,3 @@ jobs:
           gh release create next dist/* --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" \
             --prerelease --title "qlang next ($GITHUB_SHA)" \
             --notes "qlang as it is on main, for the documentation site. Not a release: use the latest release."
-      # the site rebuilds its version "next"; nothing happens without the secret (see release.yml)
-      - name: Tell the documentation site
-        continue-on-error: true
-        env:
-          SITE_TOKEN: ${{ secrets.SITE_TOKEN }}
-        run: |
-          if [ -z "$SITE_TOKEN" ]; then
-            echo "SITE_TOKEN is not set: the documentation site is not told"
-            exit 0
-          fi
-          GH_TOKEN="$SITE_TOKEN" gh api "repos/${GITHUB_REPOSITORY_OWNER}/qlang-learn/dispatches" -f event_type=qlang-next

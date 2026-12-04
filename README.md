@@ -1,6 +1,6 @@
 # qlang
 
-Un langage simple, lisible et typé, pensé pour apprendre à programmer. Sa syntaxe
+Un langage simple, lisible et typé, de l'apprentissage au serveur web. Sa syntaxe
 est en anglais et ressemble aux vrais langages (Rust, TypeScript, Lua).
 
 ```

@@ -1,9 +1,8 @@
 # Le langage qlang
 
-qlang est un langage simple, lisible et typé statiquement. Il est pensé pour
-apprendre à programmer sans rester prisonnier d'un pseudo-code : sa syntaxe est
-en anglais et ressemble aux vrais langages (Rust, TypeScript, Lua) tout en
-restant sobre.
+qlang est un langage simple, lisible et typé statiquement, de l'apprentissage
+au serveur web. Sa syntaxe est en anglais et ressemble aux vrais langages
+(Rust, TypeScript, Lua) tout en restant sobre.
 
 Ce document décrit le langage tel qu'il est implémenté. La grammaire
 [`qlang.g4`](../qlang.g4) en donne un aperçu indicatif de la syntaxe, et le
